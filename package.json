@@ -1,0 +1,21 @@
+
+{
+  "name": "opengrid-football-engine",
+  "version": "1.0.0",
+  "private": false,
+  "description": "An open-source browser football physics and gameplay engine.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.183.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.183.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2"
+  }
+}
